@@ -1,0 +1,72 @@
+.ido{
+    width: 1340px;
+    margin: 0px auto;
+    display: flex;
+    gap: 143px;
+    background-color: aliceblue;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 100px;
+}
+
+.ido_divs{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.ido_text{
+    width: 529px;
+    height: 338px;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.ido_div{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border-radius: 6px;
+    width: 648px;
+    height: 176px;
+    justify-content: center;
+    padding-left: 20px;
+    overflow: hidden;
+}
+
+.ido_div:hover{
+    border-bottom: 4px solid purple;
+    border-right: 3px solid purple;
+}
+
+@media (max-width: 480px) {
+    .ido {
+        width: 100%;
+        flex-direction: column;
+        gap: 40px;
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-bottom: 60px;
+    }
+
+    .ido_text {
+        width: 100%;
+        height: auto;
+        padding-left: 0;
+        gap: 24px;
+        text-align: center;
+    }
+
+    .ido_divs {
+        width: 100%;
+    }
+
+    .ido_div {
+        width: 100%;
+        height: auto;
+        padding: 24px 16px;
+    }
+}

@@ -1,0 +1,106 @@
+.discuss{
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 88px;
+    margin-bottom: -100px;
+    background-color: aliceblue;
+}
+
+.discuss_text{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    width: 481px;
+    height: 544px;
+}
+
+.info_text{
+    width: 336px;
+    height: 312px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.info_div{
+    width: 336px;
+    height: 96px;
+    border-radius: 10px;
+    background-color: white;
+    display: flex;
+    gap: 13px;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+.info_div_text{
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.location2{
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.location2:hover{
+    border: 2px solid #A53DFF;
+    background-color: transparent;
+}
+
+.input{
+    border: none;
+    outline: none;
+    width: 560px;
+    height: 38px;
+}
+
+.input:hover{
+    border-bottom: 2px solid #A53DFF;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 560px;
+}
+
+@media (max-width: 480px) {
+    .discuss {
+        flex-direction: column;
+        padding: 40px 16px;
+        margin-bottom: 0;
+        gap: 40px;
+    }
+
+    .discuss_text {
+        width: 100%;
+        height: auto;
+        gap: 24px;
+    }
+
+    .info_text {
+        width: 100%;
+        height: auto;
+    }
+
+    .info_div {
+        width: 100%;
+        height: auto;
+    }
+
+    .form {
+        width: 100%;
+        gap: 24px;
+    }
+
+    .input {
+        width: 100%;
+    }
+}

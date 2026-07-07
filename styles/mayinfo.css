@@ -1,0 +1,126 @@
+.container{
+    width: 1340px;
+    margin: 0px auto;
+    background-color: #F0F1F3;
+}
+
+.my_info{
+    width: 1320px;
+    height: 728px;
+    margin-top: 100px;
+    border: 2px blue dotted;
+    padding: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.my_profiles{
+    width: 268px;
+    height: 72px;
+}
+
+.logo{
+    width: 18px;
+    height: 18px;
+    color: #A53DFF;
+}
+
+.my_profiles_ul{
+    display: flex;
+}
+
+.my_profiles_link{
+    background-color: white;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.my_profiles_link:hover{
+    border:2px solid  #A53DFF;
+    border-radius: 2px;
+}
+
+.download{
+    background-color: transparent;
+    color: #A53DFF;
+    border: 2px solid #A53DFF;
+    width: 190px;
+    height: 48px;
+    border-radius: 4px;
+}
+
+.download:hover{
+    background-color: #A53DFF;
+    color: white;
+    border: none;
+}
+
+.my_info_text{
+    width: 536px;
+    height: 348px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    justify-content: center;
+}
+
+.my_info_btns{
+    display: flex;
+    gap: 12px;
+}
+
+
+
+
+
+
+@media (max-width: 480px) {
+    .container {
+        width: 100%;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+
+    .my_info {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        gap: 40px;
+        padding: 40px 16px;
+        margin-top: 50px;
+        text-align: center;
+    }
+
+    .my_info_text {
+        width: 100%;
+        height: auto;
+        align-items: center;
+    }
+
+    .my_info_btns {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+    }
+
+    .my_profiles {
+        width: 100%;
+        height: auto;
+        display: flex;
+        justify-content: center;
+    }
+
+    .my_profiles_ul {
+        justify-content: center;
+    }
+
+    .download {
+        width: 100%;
+        max-width: 280px;
+    }
+}
